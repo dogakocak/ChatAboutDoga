@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ChatAboutDoga.Console/ChatAboutDoga.ConsoleApp.csproj" Id="45f129fc-4ecb-4ff8-8f4e-5bbee62ce981" />
+  <Project Path="ChatAboutDoga.Core/ChatAboutDoga.Core.csproj" Id="8875a859-b050-4e8d-9b73-6ae05a7898df" />
+</Solution>
